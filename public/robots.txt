@@ -1,0 +1,5 @@
+# Bansify — https://pwparent.bansify.com
+User-agent: *
+Allow: /
+
+Sitemap: https://pwparent.bansify.com/sitemap.xml
